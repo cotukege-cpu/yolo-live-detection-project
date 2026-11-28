@@ -1,0 +1,6 @@
+deodorant_spray
+game_controller
+keys
+toy_figure
+wallet
+watch
